@@ -5,6 +5,7 @@ Welcome to the flow-ai-hackathon-2023 wiki!
 * Crypto News API
 * Telegram API
 * RFQ Lingo
-* Voice Synthesis of Summaries (uberduck.ai)
+* Voice Synthesis of Summaries (https://uberduck.ai)
 * DALL-E Images of Summaries (https://openai.com/dall-e-2)
-* Deployed with Kubernetes
+* Deploy with Kubernetes
+* Enforce HTTPS
