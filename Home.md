@@ -9,3 +9,4 @@ Welcome to the flow-ai-hackathon-2023 wiki!
 * DALL-E Images of Summaries (https://openai.com/dall-e-2)
 * Deploy with Kubernetes
 * Enforce HTTPS
+* Rewrite in Rust
